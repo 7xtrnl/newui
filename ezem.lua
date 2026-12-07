@@ -35,8 +35,7 @@
 	Settings + Theme tabs are added automatically (cfg.AutoSettings = false to disable).
 ]]
 
-local Players = game:GetService("Players")
-local UIS = local UIS = game:GetService("UserInputService")
+local Players = game:GetService("Players")local UIS = game:GetService("UserInputService")
 local TweenService = game:GetService("TweenService")
 local RunService = game:GetService("RunService")
 local CoreGui = game:GetService("CoreGui")
