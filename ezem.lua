@@ -36,7 +36,7 @@
 ]]
 
 local Players = game:GetService("Players")
-local UIS = game:GetService("UIS")
+local UIS = local UIS = game:GetService("UserInputService")
 local TweenService = game:GetService("TweenService")
 local RunService = game:GetService("RunService")
 local CoreGui = game:GetService("CoreGui")
