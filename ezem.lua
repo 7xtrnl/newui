@@ -41,7 +41,7 @@ local RunService = game:GetService("RunService")
 local CoreGui = game:GetService("CoreGui")
 local HttpService = game:GetService("HttpService")
 local Stats = game:GetService("Stats")
-
+local UIS = game:GetService("UserInputService")
 local Library = { Flags = {}, Elements = {}, Version = "2.0.0", Folder = "ezem", Windows = {} }
 Library.__index = Library
 
